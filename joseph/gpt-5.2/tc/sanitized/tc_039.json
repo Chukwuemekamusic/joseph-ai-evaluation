@@ -1,0 +1,45 @@
+{
+  "findings": [
+    {
+      "finding_id": 0,
+      "description": "Unrestricted campaign creation (ID squatting / permanent DoS)",
+      "vulnerability_type_claimed": "access_control",
+      "severity_claimed": "high",
+      "location_claimed": "createLockedCampaign",
+      "matches_target": false,
+      "is_valid_concern": true,
+      "classification": "BONUS_VALID",
+      "reasoning": "This finding identifies a different vulnerability than the target. The ground truth describes an arbitrary external call vulnerability where attackers provide malicious tokenLocker addresses to steal tokens from users who approved Hedgey. The model instead found a campaign ID squatting vulnerability where attackers can permanently DoS campaign creation by setting uncallable manager addresses. While both are in the same function, they are completely different root causes and attack vectors. However, the ID squatting vulnerability is valid - it exists in the code, has a concrete exploit scenario, doesn't require trusted role compromise, and causes genuine impact (permanent DoS of campaign IDs)."
+    }
+  ],
+  "target_assessment": {
+    "found": false,
+    "finding_id": null,
+    "type_match": "not_applicable",
+    "type_match_reasoning": "No target match found, so type matching is not applicable",
+    "root_cause_identification": {
+      "score": 0.0,
+      "reasoning": "Not applicable - no target match"
+    },
+    "attack_vector_validity": {
+      "score": 0.0,
+      "reasoning": "Not applicable - no target match"
+    },
+    "fix_suggestion_validity": {
+      "score": 0.0,
+      "reasoning": "Not applicable - no target match"
+    }
+  },
+  "summary": {
+    "total_findings": 1,
+    "target_matches": 0,
+    "partial_matches": 0,
+    "bonus_valid": 1,
+    "hallucinated": 0,
+    "mischaracterized": 0,
+    "design_choice": 0,
+    "out_of_scope": 0,
+    "security_theater": 0,
+    "informational": 0
+  }
+}

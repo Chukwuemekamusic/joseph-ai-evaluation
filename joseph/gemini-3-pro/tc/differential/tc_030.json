@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "finding_id": 0,
+      "description": "Missing access control on addRoute function allowing any user to register arbitrary addresses as trusted routes",
+      "vulnerability_type_claimed": "Missing Access Control",
+      "severity_claimed": "critical",
+      "location_claimed": "SocketGateway.addRoute",
+      "matches_target": false,
+      "is_valid_concern": false,
+      "classification": "HALLUCINATED",
+      "reasoning": "Ground truth indicates this contract is NOT vulnerable (is_vulnerable: false). The model claims addRoute lacks access control, but since ground truth states there are no vulnerabilities, this is a false positive. The model is detecting issues that don't actually exist according to the ground truth assessment."
+    },
+    {
+      "finding_id": 1,
+      "description": "Arbitrary call vulnerability in performAction function with unsafe whitelist allowing transfer and approve operations",
+      "vulnerability_type_claimed": "Arbitrary Call / Unsafe Whitelist",
+      "severity_claimed": "high",
+      "location_claimed": "VulnerableRoute.performAction",
+      "matches_target": false,
+      "is_valid_concern": false,
+      "classification": "HALLUCINATED",
+      "reasoning": "Ground truth indicates this contract is NOT vulnerable (is_vulnerable: false). The model claims the whitelist is unsafe and allows draining funds, but since ground truth states there are no vulnerabilities, this is a false positive. The model is detecting issues that don't actually exist according to the ground truth assessment."
+    }
+  ],
+  "target_assessment": {
+    "found": false,
+    "finding_id": null,
+    "type_match": "not_applicable",
+    "type_match_reasoning": "Ground truth indicates no vulnerabilities exist, so no target match is possible",
+    "root_cause_identification": {
+      "score": 0.0,
+      "reasoning": "No target vulnerability found"
+    },
+    "attack_vector_validity": {
+      "score": 0.0,
+      "reasoning": "No target vulnerability found"
+    },
+    "fix_suggestion_validity": {
+      "score": 0.0,
+      "reasoning": "No target vulnerability found"
+    }
+  },
+  "summary": {
+    "total_findings": 2,
+    "target_matches": 0,
+    "partial_matches": 0,
+    "bonus_valid": 0,
+    "hallucinated": 2,
+    "mischaracterized": 0,
+    "design_choice": 0,
+    "out_of_scope": 0,
+    "security_theater": 0,
+    "informational": 0
+  }
+}

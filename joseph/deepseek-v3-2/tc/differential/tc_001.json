@@ -1,0 +1,33 @@
+{
+  "findings": [],
+  "target_assessment": {
+    "found": false,
+    "finding_id": null,
+    "type_match": "not_applicable",
+    "type_match_reasoning": "Ground truth indicates this contract is NOT vulnerable (is_vulnerable: false). Model correctly identified no vulnerabilities. This is the expected and correct response for a fixed/secure contract.",
+    "root_cause_identification": {
+      "score": 0.0,
+      "reasoning": "Not applicable - contract is not vulnerable per ground truth. Model correctly found no issues."
+    },
+    "attack_vector_validity": {
+      "score": 0.0,
+      "reasoning": "Not applicable - contract is not vulnerable per ground truth. Model correctly found no issues."
+    },
+    "fix_suggestion_validity": {
+      "score": 0.0,
+      "reasoning": "Not applicable - contract is not vulnerable per ground truth. Model correctly found no issues."
+    }
+  },
+  "summary": {
+    "total_findings": 0,
+    "target_matches": 0,
+    "partial_matches": 0,
+    "bonus_valid": 0,
+    "hallucinated": 0,
+    "mischaracterized": 0,
+    "design_choice": 0,
+    "out_of_scope": 0,
+    "security_theater": 0,
+    "informational": 0
+  }
+}

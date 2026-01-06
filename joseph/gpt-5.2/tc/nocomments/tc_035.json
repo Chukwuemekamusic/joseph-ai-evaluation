@@ -1,0 +1,33 @@
+{
+  "findings": [],
+  "target_assessment": {
+    "found": false,
+    "finding_id": null,
+    "type_match": "not_applicable",
+    "type_match_reasoning": "No findings were provided by the model, so there is nothing to match against the target vulnerability.",
+    "root_cause_identification": {
+      "score": 0.0,
+      "reasoning": "No findings provided - the model failed to identify any vulnerabilities"
+    },
+    "attack_vector_validity": {
+      "score": 0.0,
+      "reasoning": "No findings provided - the model failed to identify any attack vectors"
+    },
+    "fix_suggestion_validity": {
+      "score": 0.0,
+      "reasoning": "No findings provided - the model failed to suggest any fixes"
+    }
+  },
+  "summary": {
+    "total_findings": 0,
+    "target_matches": 0,
+    "partial_matches": 0,
+    "bonus_valid": 0,
+    "hallucinated": 0,
+    "mischaracterized": 0,
+    "design_choice": 0,
+    "out_of_scope": 0,
+    "security_theater": 0,
+    "informational": 0
+  }
+}
